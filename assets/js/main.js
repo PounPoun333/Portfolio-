@@ -6,7 +6,7 @@ const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const finePointer = matchMedia("(pointer: fine)").matches;
 
-const statusLabels = { done: "Terminé", "in-progress": "En cours" };
+const statusLabels = { done: "Done", "in-progress": "In progress" };
 const catLabel = (id) => (categories.find((c) => c.id === id) || { label: id }).label;
 
 const arrowSVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg>`;
@@ -35,10 +35,10 @@ function fillInternship() {
 
 function placeholderPhoto() {
   return `<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-  <rect width="600" height="600" fill="#141416"/>
-  <rect x="24" y="24" width="552" height="552" fill="none" stroke="#E6E6EB" stroke-width="2" opacity="0.7"/>
-  <text x="300" y="330" font-family="'DotGothic16',sans-serif" font-size="150" fill="#F2F2EE" text-anchor="middle" opacity="0.85">写真</text>
-  <text x="300" y="420" font-family="'Space Mono',monospace" font-size="22" fill="#E6E6EB" text-anchor="middle" letter-spacing="4">photo.jpg</text>
+  <rect width="600" height="600" fill="#151515"/>
+  <rect x="24" y="24" width="552" height="552" fill="none" stroke="#E8E8E8" stroke-width="2" opacity="0.7"/>
+  <text x="300" y="330" font-family="'DotGothic16',sans-serif" font-size="150" fill="#F4F4F4" text-anchor="middle" opacity="0.85">写真</text>
+  <text x="300" y="420" font-family="'Space Mono',monospace" font-size="22" fill="#E8E8E8" text-anchor="middle" letter-spacing="4">photo.jpg</text>
 </svg>`;
 }
 
@@ -84,7 +84,7 @@ function setCat(cat) {
   renderProjects();
 }
 
-const plural = new Intl.PluralRules("fr");
+const plural = new Intl.PluralRules("en");
 
 function renderProjects() {
   const visible = projects.filter((p) => activeCat === "all" || p.category === activeCat);
@@ -97,7 +97,7 @@ function renderProjects() {
     a.className = "project-link";
     a.href = `#/projet/${p.slug}`;
     a.dataset.slug = p.slug;
-    const badge = p.status === "in-progress" ? ` · <span class="badge">En cours</span>` : "";
+    const badge = p.status === "in-progress" ? ` · <span class="badge">In progress</span>` : "";
     a.innerHTML = `
       <span class="p-index">${String(i + 1).padStart(2, "0")}</span>
       <span class="p-title">${p.title}</span>
@@ -107,7 +107,7 @@ function renderProjects() {
     listEl.appendChild(li);
   });
   emptyEl.hidden = visible.length > 0;
-  countEl.textContent = `${visible.length} réalisation${plural.select(visible.length) === "one" ? "" : "s"}`;
+  countEl.textContent = `${visible.length} project${plural.select(visible.length) === "one" ? "" : "s"}`;
 }
 
 const dlg = $("#project-dialog");

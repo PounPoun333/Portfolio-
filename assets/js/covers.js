@@ -1,20 +1,20 @@
 let uid = 0;
 
 const C = {
-  bg: "#0B0B0D",
-  bg2: "#141416",
-  white: "#F2F2EE",
-  gray: "#8E8E96",
-  silver: "#E6E6EB",
+  bg: "#0C0C0C",
+  bg2: "#151515",
+  white: "#F4F4F4",
+  gray: "#8C8C8C",
+  silver: "#E8E8E8",
 };
 
 function metalDefs(id) {
   return `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#FFFFFF"/>
-    <stop offset="0.45" stop-color="#C7C7D0"/>
-    <stop offset="0.55" stop-color="#84848E"/>
-    <stop offset="0.75" stop-color="#D9D9E2"/>
-    <stop offset="1" stop-color="#F7F7FA"/>
+    <stop offset="0.45" stop-color="#D6D6D6"/>
+    <stop offset="0.55" stop-color="#909090"/>
+    <stop offset="0.75" stop-color="#D0D0D0"/>
+    <stop offset="1" stop-color="#FAFAFA"/>
   </linearGradient>`;
 }
 
@@ -51,7 +51,7 @@ function web(label) {
   <circle cx="126" cy="128" r="9" fill="${C.silver}"/>
   <circle cx="156" cy="128" r="9" fill="${C.gray}"/>
   <circle cx="186" cy="128" r="9" fill="${C.white}"/>
-  <rect x="230" y="112" width="420" height="32" rx="16" fill="#1B1B20"/>
+  <rect x="230" y="112" width="420" height="32" rx="16" fill="#1B1B1B"/>
   <text x="252" y="134" font-family="'Space Mono',monospace" font-size="18" fill="${C.silver}">${label}</text>
   <text x="165" y="420" font-family="'DotGothic16',sans-serif" font-size="150" fill="${C.white}">剣道</text>
   <line x1="470" y1="430" x2="665" y2="225" stroke="${C.silver}" stroke-width="16" stroke-linecap="round"/>

@@ -1,72 +1,68 @@
 # Portfolio
 
-Site portfolio statique en HTML/CSS/JS vanilla, sans étape de build. Pensé pour être hébergé gratuitement sur GitHub Pages.
+Static portfolio site in vanilla HTML/CSS/JS, no build step. Ready for GitHub Pages.
 
-## Lancer le site en local
+## Run locally
 
 ```bash
 cd portfolio
 python3 -m http.server 8000
 ```
 
-Puis ouvrir http://localhost:8000
+Then open http://localhost:8000
 
-## Modifier le contenu
+## Edit the content
 
-Tout le contenu se trouve dans `assets/js/data.js` :
+Everything lives in `assets/js/data.js`: profile, internship, projects.
 
-- `profile` : prénom, nom, rôle, bio, email, liens LinkedIn / Instagram
-- `internship` : le stage chez Konst Creative Studio (poste, période, missions)
-- `projects` : la liste des réalisations
+### Add a project
 
-### Ajouter un projet
-
-Copier un bloc existant dans `projects` et changer les champs :
+Copy a block in `projects` and change the fields:
 
 ```js
 {
-  slug: "mon-affiche",            // identifiant unique, sans espaces
-  title: "Affiche — festival",    // titre affiché
+  slug: "my-poster",              // unique id, no spaces
+  title: "Poster — festival",     // displayed title
   category: "affiche",            // all, site, affiche, rs, video, stage
-  year: "2025",
-  status: "done",                 // "done" ou "in-progress" (badge « En cours »)
-  role: "Création graphique",
-  summary: "Une phrase d'accroche.",
-  description: "Plusieurs lignes possibles\navec des retours à la ligne.",
-  tags: ["Affiche", "Illustration"],
-  cover: { type: "svg", art: "shinai" },   // visuel généré : enso, hanko, web, shinai
-  // link: "https://...",                  // optionnel : bouton « Voir le projet en ligne »
+  year: "2026",
+  status: "done",                 // "done" or "in-progress" (badge « In progress »)
+  role: "Graphic design",
+  summary: "One-line hook.",
+  description: "Several lines possible\nwith line breaks.",
+  tags: ["Poster", "Illustration"],
+  cover: { type: "svg", art: "shinai" },   // generated visual: halo, hanko, web, shinai, barcode
+  // link: "https://...",                  // optional: "See the project online" button
 },
 ```
 
-### Ajouter ta photo de profil
+### Add your profile photo
 
-1. Placer ta photo (carrée de préférence) dans `assets/img/` (ex. `assets/img/photo.jpg`)
-2. Dans `data.js`, remplacer `photo: null` par :
-
-```js
-photo: { src: "assets/img/photo.jpg", alt: "Portrait de Kaori Panzani" },
-```
-
-Sans photo, un placeholder encadré s’affiche à la place.
-
-### Ajouter une vraie image comme visuel de projet
-
-1. Placer l'image dans `assets/img/` (ex. `assets/img/affiche-festival.jpg`)
-2. Utiliser ce type de couverture :
+1. Put your photo (square preferred) in `assets/img/` (e.g. `assets/img/photo.jpg`)
+2. In `data.js`, replace `photo: null` with:
 
 ```js
-cover: { type: "image", src: "assets/img/affiche-festival.jpg", alt: "Affiche du festival", width: 1200, height: 1600 },
+photo: { src: "assets/img/photo.jpg", alt: "Portrait of Kaori Panzani" },
 ```
 
-## Changer la direction artistique
+Without a photo, a framed placeholder is shown instead.
 
-- Couleurs : les variables en haut de `assets/css/style.css` (`:root`) : fond sombre `--bg`, blanc `--white`, gris `--gray`, métal `--silver`, effet chrome `--chrome`, section claire `--light`
-- Polices : le lien Google Fonts dans `index.html` + les variables `--font-*` dans `style.css` (titres blackletter `Pirata One`, accents script `Pinyon Script`, texte `Space Grotesk`, méta `Space Mono`, japonais `DotGothic16` pour les visuels)
-- Le nom, le texte du hero, la section À propos et le contact viennent de `data.js`
+### Add a real image as a project cover
 
-## Déployer sur GitHub Pages
+1. Put the image in `assets/img/` (e.g. `assets/img/poster-festival.jpg`)
+2. Use this cover:
 
-1. Créer un dépôt sur GitHub (par exemple `portfolio`) et y pousser ce dossier à la racine
-2. Dans le dépôt : Settings → Pages → Source « Deploy from a branch » → branche `main`, dossier `/ (root)` → Save
-3. Le site sera disponible à l'adresse `https://<ton-compte>.github.io/portfolio/`
+```js
+cover: { type: "image", src: "assets/img/poster-festival.jpg", alt: "Festival poster", width: 1200, height: 1600 },
+```
+
+## Change the art direction
+
+- Colors: the variables at the top of `assets/css/style.css` (`:root`): dark background `--bg`, `--white`, `--gray`, metal `--silver`, chrome effect `--chrome`, light section `--light`
+- Fonts: the Google Fonts link in `index.html` + the `--font-*` variables in `style.css` (display `Syne`, script accents `Pinyon Script`, body `Space Grotesk`, meta `Space Mono`, Japanese `DotGothic16` for the visuals)
+- Name, hero text, About section and contact all come from `data.js`
+
+## Deploy on GitHub Pages
+
+1. Push this folder to the root of a GitHub repo (e.g. `Portfolio-`)
+2. In the repo: Settings → Pages → Source « Deploy from a branch » → branch `main`, folder `/ (root)` → Save
+3. The site goes live at `https://<your-account>.github.io/<repo>/`

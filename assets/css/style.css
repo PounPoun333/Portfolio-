@@ -1,15 +1,15 @@
 :root {
-  --bg: #0B0B0D;
-  --bg-2: #141416;
-  --white: #F2F2EE;
-  --gray: #8E8E96;
-  --silver: #E6E6EB;
-  --light: #ECECEF;
-  --ink: #0B0B0D;
-  --line-d: rgba(242, 242, 238, 0.16);
-  --line-l: rgba(11, 11, 13, 0.25);
-  --chrome: linear-gradient(180deg, #FFFFFF 0%, #D4D4DC 38%, #8F8F99 52%, #CFCFDA 68%, #F7F7FA 100%);
-  --font-display: "Pirata One", serif;
+  --bg: #0C0C0C;
+  --bg-2: #151515;
+  --white: #F4F4F4;
+  --gray: #8C8C8C;
+  --silver: #E8E8E8;
+  --light: #ECECEC;
+  --ink: #0C0C0C;
+  --line-d: rgba(244, 244, 244, 0.16);
+  --line-l: rgba(12, 12, 12, 0.25);
+  --chrome: linear-gradient(180deg, #FFFFFF 0%, #D6D6D6 38%, #909090 52%, #D0D0D0 68%, #FAFAFA 100%);
+  --font-display: "Syne", sans-serif;
   --font-script: "Pinyon Script", cursive;
   --font-body: "Space Grotesk", sans-serif;
   --font-mono: "Space Mono", monospace;
@@ -42,6 +42,16 @@ body {
   line-height: 1.55;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 img,
@@ -130,7 +140,7 @@ button {
 }
 
 .site-header.scrolled {
-  background: rgba(11, 11, 13, 0.85);
+  background: rgba(12, 12, 12, 0.85);
   backdrop-filter: blur(10px);
   box-shadow: 0 1px 0 var(--line-d);
 }
@@ -141,8 +151,9 @@ button {
   gap: 0.7rem;
   text-decoration: none;
   font-family: var(--font-display);
-  font-size: 1.15rem;
-  letter-spacing: 0.04em;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
 }
 
 .brand-cross {
@@ -187,8 +198,15 @@ button {
   right: -15%;
   width: 60vw;
   height: 60vw;
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.08), transparent 62%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.09), transparent 62%);
   pointer-events: none;
+  animation: glow 9s ease-in-out infinite;
+}
+
+@keyframes glow {
+  50% {
+    opacity: 0.45;
+  }
 }
 
 .hero-vertical {
@@ -198,7 +216,8 @@ button {
   transform: translateY(-50%);
   writing-mode: vertical-rl;
   font-family: var(--font-display);
-  font-size: 1.1rem;
+  font-weight: 700;
+  font-size: 1rem;
   letter-spacing: 0.5em;
   color: var(--gray);
   margin: 0;
@@ -209,45 +228,30 @@ button {
   max-width: 1200px;
   margin: 0 auto;
   width: 100%;
-  padding-top: 4.5rem;
-}
-
-.halo {
-  position: absolute;
-  top: -0.5rem;
-  left: clamp(0.5rem, 10vw, 10rem);
-  width: clamp(150px, 20vw, 230px);
-  animation: float 5.5s ease-in-out infinite;
-}
-
-@keyframes float {
-  50% {
-    transform: translateY(-9px);
-  }
 }
 
 .sticker {
   position: absolute;
-  top: 0;
+  top: -2.4rem;
   right: clamp(0rem, 6vw, 5rem);
   transform: rotate(4deg);
   border: 1.5px solid var(--silver);
   color: var(--silver);
   background: var(--bg);
-  font-family: var(--font-display);
-  font-size: clamp(0.85rem, 1.8vw, 1.1rem);
-  padding: 0.4rem 0.9rem;
-  letter-spacing: 0.06em;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  padding: 0.45rem 0.8rem;
+  letter-spacing: 0.18em;
 }
 
 .hero-title {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 400;
-  text-transform: uppercase;
-  font-size: clamp(3rem, 12vw, 10rem);
-  line-height: 1;
-  letter-spacing: 0.01em;
+  font-weight: 800;
+  font-size: clamp(2.8rem, 11vw, 9rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
 }
 
 .hero-title .line {
@@ -427,10 +431,10 @@ button {
 .section-head h2 {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 400;
-  text-transform: uppercase;
-  font-size: clamp(2.2rem, 6vw, 4.2rem);
-  line-height: 1;
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
 }
 
 .section-jp {
@@ -508,10 +512,10 @@ button {
 .internship h3 {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 400;
-  text-transform: uppercase;
-  font-size: clamp(1.5rem, 3.4vw, 2.4rem);
-  line-height: 1.1;
+  font-weight: 700;
+  font-size: clamp(1.4rem, 3.2vw, 2.2rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
 }
 
 .internship h3 span {
@@ -566,12 +570,12 @@ button {
 }
 
 .works .section-jp {
-  color: rgba(11, 11, 13, 0.55);
+  color: rgba(12, 12, 12, 0.55);
 }
 
 .works-count {
   margin: -1.2rem 0 1.4rem;
-  color: rgba(11, 11, 13, 0.6);
+  color: rgba(12, 12, 12, 0.6);
   font-family: var(--font-mono);
   font-size: 0.85rem;
   font-variant-numeric: tabular-nums;
@@ -638,7 +642,7 @@ button {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-size: 0.9rem;
-  color: rgba(11, 11, 13, 0.55);
+  color: rgba(12, 12, 12, 0.55);
   transition: color 0.25s ease;
 }
 
@@ -649,10 +653,10 @@ button {
 
 .p-title {
   font-family: var(--font-display);
-  font-weight: 400;
-  text-transform: uppercase;
-  font-size: clamp(1.6rem, 4vw, 2.8rem);
-  line-height: 1.05;
+  font-weight: 700;
+  font-size: clamp(1.4rem, 3.4vw, 2.4rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
   overflow-wrap: break-word;
 }
 
@@ -667,14 +671,14 @@ button {
 .p-meta {
   font-family: var(--font-mono);
   font-size: 0.82rem;
-  color: rgba(11, 11, 13, 0.6);
+  color: rgba(12, 12, 12, 0.6);
   white-space: nowrap;
   transition: color 0.25s ease;
 }
 
 .project-link:hover .p-meta,
 .project-link:focus-visible .p-meta {
-  color: rgba(236, 236, 239, 0.75);
+  color: rgba(236, 236, 236, 0.75);
 }
 
 .badge {
@@ -702,7 +706,7 @@ button {
   margin: 0;
   padding: 3rem 0.8rem;
   border-bottom: 1px solid var(--line-l);
-  color: rgba(11, 11, 13, 0.6);
+  color: rgba(12, 12, 12, 0.6);
   font-family: var(--font-mono);
   font-size: 0.9rem;
 }
@@ -716,7 +720,7 @@ button {
   aspect-ratio: 4 / 3;
   background: var(--bg);
   border: 2px solid var(--silver);
-  box-shadow: 0 24px 60px rgba(11, 11, 13, 0.45);
+  box-shadow: 0 24px 60px rgba(12, 12, 12, 0.45);
   overflow: hidden;
   opacity: 0;
   pointer-events: none;
@@ -750,10 +754,10 @@ button {
 .contact h2 {
   margin: 0 0 1.4rem;
   font-family: var(--font-display);
-  font-weight: 400;
-  text-transform: uppercase;
-  font-size: clamp(2.8rem, 9vw, 6.5rem);
-  line-height: 1;
+  font-weight: 800;
+  font-size: clamp(2.6rem, 8vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
   background: var(--chrome);
   -webkit-background-clip: text;
   background-clip: text;
@@ -853,7 +857,7 @@ button {
 }
 
 .project-dialog::backdrop {
-  background: rgba(5, 5, 8, 0.75);
+  background: rgba(5, 5, 5, 0.75);
   backdrop-filter: blur(6px);
 }
 
@@ -894,10 +898,10 @@ button {
 .dialog-body h3 {
   margin: 0 0 1rem;
   font-family: var(--font-display);
-  font-weight: 400;
-  text-transform: uppercase;
-  font-size: clamp(1.9rem, 4.4vw, 3rem);
-  line-height: 1.05;
+  font-weight: 700;
+  font-size: clamp(1.7rem, 4vw, 2.6rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
   background: var(--chrome);
   -webkit-background-clip: text;
   background-clip: text;
@@ -993,16 +997,6 @@ button {
     display: none;
   }
 
-  .hero-inner {
-    padding-top: 5.5rem;
-  }
-
-  .halo {
-    top: 0;
-    left: 0;
-    width: 130px;
-  }
-
   .sticker {
     position: static;
     display: inline-block;
@@ -1091,8 +1085,7 @@ button {
     animation: none;
   }
 
-  .cursor,
-  .halo {
+  .cursor {
     animation: none;
   }
 

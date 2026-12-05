@@ -1,67 +1,67 @@
 export const profile = {
   firstName: "Kaori",
   lastName: "Panzani",
-  role: "Communication digitale & création multimédia",
-  statusLine: "open to stage & missions",
+  role: "Last year student in multimedia writing",
+  statusLine: "open to internship & freelance",
   tagline:
-    "Assistante en communication digitale et création multimédia pendant mon premier stage chez Konst Creative Studio. Ici, je rassemble ce que j’ai créé, et ce que je crée encore.",
+    "Digital communication and multimedia creation assistant during my first internship at Konst Creative Studio. Here I gather what I’ve made, and what I’m still making.",
   bio:
-    "Étudiante en communication digitale et création multimédia, j’ai réalisé mon premier stage chez Konst Creative Studio, où j’ai créé des contenus pour les réseaux sociaux, des visuels et des vidéos. J’aime donner une vraie voix aux marques, avec des idées simples et bien exécutées.",
-  email: "prenom.nom@email.com",
-  linkedin: "https://www.linkedin.com/in/ton-profil",
-  instagram: "https://www.instagram.com/ton.compte",
+    "Final-year student in multimedia writing. I did my first internship at Konst Creative Studio, where I created social media content, visuals and videos. I like giving brands a real voice with simple, well-executed ideas.",
+  email: "kaori.panzani@email.com",
+  linkedin: "https://www.linkedin.com/in/your-profile",
+  instagram: "https://www.instagram.com/your.account",
   photo: null,
-  skills: ["Photoshop", "Illustrator", "Premiere Pro", "After Effects", "Figma", "Canva", "HTML / CSS"],
+  skills: ["Figma", "Canva", "CapCut", "Illustrator", "GitHub", "Premiere Pro"],
 };
 
 export const internship = {
   company: "Konst Creative Studio",
-  role: "Assistante communication digitale & création multimédia",
+  role: "Digital communication & multimedia creation assistant",
   period: "2025",
   missions: [
-    "Gestion des réseaux sociaux : création de posts et planning éditorial",
-    "Création de visuels et d’affiches",
-    "Montage vidéo, formats courts",
-    "Community management et réponses aux commentaires",
+    "Social media management: posts and editorial planning",
+    "Visual and poster design",
+    "Video editing, short formats",
+    "Community management and comment replies",
   ],
 };
 
 export const categories = [
-  { id: "all", label: "Tout" },
-  { id: "site", label: "Sites web" },
-  { id: "affiche", label: "Affiches" },
-  { id: "rs", label: "Réseaux sociaux" },
-  { id: "video", label: "Vidéo" },
-  { id: "stage", label: "Stage & pro" },
+  { id: "all", label: "All" },
+  { id: "site", label: "Websites" },
+  { id: "affiche", label: "Posters" },
+  { id: "rs", label: "Social media" },
+  { id: "video", label: "Video" },
+  { id: "stage", label: "Internship" },
 ];
 
 export const projects = [
   {
     slug: "konst-creative-studio",
-    title: "Stage — Konst Creative Studio",
+    title: "Internship — Konst Creative Studio",
     category: "stage",
     year: "2025",
     status: "done",
-    role: "Assistante communication digitale & création multimédia",
+    role: "Digital communication & multimedia creation assistant",
     summary:
-      "Mes premières réalisations professionnelles : réseaux sociaux, visuels et vidéos pour les clients du studio.",
+      "My first professional work: social media, visuals and videos for the studio’s clients.",
     description:
-      "Pendant ce stage, j’ai participé à la communication digitale du studio au quotidien. Remplace ce texte par tes réalisations concrètes (exemples ci-dessous).\n\nÀ compléter : ce que tu as fait, ce que tu as appris, un résultat chiffré si tu en as un.",
-    tags: ["Réseaux sociaux", "Visuels", "Montage vidéo", "Community management"],
+      "During this internship I took part in the studio’s day-to-day digital communication. Replace this text with your concrete achievements.\n\nTo add: what you did, what you learned, a metric if you have one.",
+    tags: ["Social media", "Visuals", "Video editing", "Community management"],
     cover: { type: "svg", art: "hanko", kanji: "創" },
   },
   {
-    slug: "site-club-kendo",
-    title: "Site du club de kendo",
+    slug: "kendo-club-website",
+    title: "Kendo club website",
     category: "site",
     year: "2025",
     status: "in-progress",
-    role: "Design & développement",
+    role: "Design & development",
     summary:
-      "Le site vitrine de mon club de kendo : présentation du club, horaires des entraînements, galerie et actualités.",
+      "The showcase website of my kendo club: about the club, training schedule, gallery and news.",
     description:
-      "Je réalise actuellement ce site en parallèle de mes cours. Il est encore en cours de réalisation, il arrivera ici dès qu’il sera en ligne.\n\nÀ compléter : les pages prévues, les technos utilisées, ta démarche.",
-    tags: ["Web design", "Intégration", "En cours"],
+      "I’m building this site alongside my studies. It’s still in progress and will show up here once it’s online.\n\nTo add: planned pages, stack, your approach.",
+    tags: ["Web design", "Development", "In progress"],
     cover: { type: "svg", art: "web", label: "club-kendo.fr" },
   },
 ];
