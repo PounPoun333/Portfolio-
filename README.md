@@ -61,8 +61,8 @@ cover: { type: "image", src: "assets/img/affiche-festival.jpg", alt: "Affiche du
 
 ## Changer la direction artistique
 
-- Couleurs : les variables en haut de `assets/css/style.css` (`:root`) : fond sombre `--bg`, accent bleu électrique `--volt`, section claire `--lavender`, texte `--white`
-- Polices : le lien Google Fonts dans `index.html` + les variables `--font-*` dans `style.css` (titres pixel `Silkscreen`, texte `Space Grotesk`, méta `Space Mono`, accents japonais `DotGothic16`)
+- Couleurs : les variables en haut de `assets/css/style.css` (`:root`) : fond sombre `--bg`, blanc `--white`, gris `--gray`, métal `--silver`, effet chrome `--chrome`, section claire `--light`
+- Polices : le lien Google Fonts dans `index.html` + les variables `--font-*` dans `style.css` (titres blackletter `Pirata One`, accents script `Pinyon Script`, texte `Space Grotesk`, méta `Space Mono`, japonais `DotGothic16` pour les visuels)
 - Le nom, le texte du hero, la section À propos et le contact viennent de `data.js`
 
 ## Déployer sur GitHub Pages
