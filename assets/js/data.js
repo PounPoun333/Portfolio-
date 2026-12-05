@@ -4,9 +4,9 @@ export const profile = {
   role: "Last year student in multimedia writing",
   statusLine: "open to internship & freelance",
   tagline:
-    "Digital communication and multimedia creation assistant during my first internship at Konst Creative Studio. Here I gather what I’ve made, and what I’m still making.",
+    "Multimedia writing student with a passion for digital communication, visual design and video. This portfolio gathers my projects, from my first internship at Konst Creative Studio to the website I’m building for my kendo club.",
   bio:
-    "Final-year student in multimedia writing. I did my first internship at Konst Creative Studio, where I created social media content, visuals and videos. I like giving brands a real voice with simple, well-executed ideas.",
+    "Multimedia writing student based in Brussels. During my 8-week internship at Konst Creative Studio, I produced social media content for 4 clients at once, from deep research and strategy to final reels and carousels. I like giving brands a real voice with simple, well-executed ideas.",
   email: "kaori.panzani@email.com",
   linkedin: "https://www.linkedin.com/in/your-profile",
   instagram: "https://www.instagram.com/your.account",
@@ -16,13 +16,15 @@ export const profile = {
 
 export const internship = {
   company: "Konst Creative Studio",
-  role: "Digital communication & multimedia creation assistant",
-  period: "2025",
+  role: "Digital communication & multimedia content assistant",
+  period: "20 Apr – 12 Jun 2026",
+  clients: "Booma Club · Café Luxembourg · Bouge · GlowPhysio",
   missions: [
-    "Social media management: posts and editorial planning",
-    "Visual and poster design",
-    "Video editing, short formats",
-    "Community management and comment replies",
+    "Content creation for 4 clients at once: reels, TikToks, carousels, stories (Canva, CapCut)",
+    "Strategic analysis: deep research, competitor mapping, moodboards, buyer personas, launch strategy (Bouge)",
+    "Hooks & storytelling writing, shot lists and shoot briefs, editorial calendar managed on Rella",
+    "Video editing on CapCut (reels, BTS, aftermovies) and visual design on Canva",
+    "Assistance on client shoots and in client meetings, daily workflow on Asana & Slack",
   ],
 };
 
@@ -40,21 +42,21 @@ export const projects = [
     slug: "konst-creative-studio",
     title: "Internship — Konst Creative Studio",
     category: "stage",
-    year: "2025",
+    year: "2026",
     status: "done",
-    role: "Digital communication & multimedia creation assistant",
+    role: "Digital communication & multimedia content assistant",
     summary:
-      "My first professional work: social media, visuals and videos for the studio’s clients.",
+      "8 weeks at a creative studio in Ixelles, Brussels: content production and strategy for 4 clients (Booma Club, Café Luxembourg, Bouge, GlowPhysio).",
     description:
-      "During this internship I took part in the studio’s day-to-day digital communication. Replace this text with your concrete achievements.\n\nTo add: what you did, what you learned, a metric if you have one.",
-    tags: ["Social media", "Visuals", "Video editing", "Community management"],
+      "During 8 weeks at Konst Creative Studio (20 April – 12 June 2026), I produced social media content for 4 simultaneous clients: reels, TikToks, carousels and stories, designed on Canva and edited on CapCut.\n\nOn the strategy side, I ran deep research on Booma Club and Café Luxembourg (audience, tone of voice, online audit, competitor mapping), built moodboards, a buyer persona and a launch strategy for Bouge, and wrote hooks and storytelling for every format.\n\nI also managed the editorial calendar on Rella for all clients, prepared shoot briefs and shot lists, assisted on client shoots, and attended client meetings. My supervisor rated all 5 professional competencies as acquired (N2) at the end of the internship.",
+    tags: ["Social media", "Strategy", "Canva", "CapCut", "Rella", "Asana"],
     cover: { type: "svg", art: "hanko", kanji: "創" },
   },
   {
     slug: "kendo-club-website",
     title: "Kendo club website",
     category: "site",
-    year: "2025",
+    year: "2026",
     status: "in-progress",
     role: "Design & development",
     summary:
